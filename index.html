@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نادي الحلة للقهوة المختصة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☕ نادي الحلة للقهوة المختصة</h1>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#menu">القائمة</a>
+            <a href="#order">اطلب الآن</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>نكهة القهوة الأصيلة في كل كوب</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🔥 تحميص طازج</h3>
+                <img src="grinder.jpg" class="card-img"/>
+                <p>حبوب بن مختارة تُحمص يومياً.</p>
+            </div>
+            <div class="card">
+                <h3>🧊 مشروبات باردة</h3>
+                <img src="color-drinks.webp" class="card-img"/>
+                <p>تشكيلة آيس لاتيه وكولد برو.</p>
+            </div>
+            <div class="card">
+                <h3>🍰 حلويات طازجة</h3>
+                <img src="sweets.jfif" class="card-img"/>
+                <p>كوكيز وتشيز كيك يومي.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="content">
+        <h2>قائمة المشروبات والأسعار</h2>
+        <img src="coffee.jpg" class="main-img"/>
+        <table>
+            <tr><th>المشروب</th><th>الحجم</th><th>السعر</th></tr>
+            <tr><td>إسبريسو دبل</td><td>صغير</td><td>3,000 د.ع</td></tr>
+            <tr><td>فلات وايت</td><td>وسط</td><td>4,500 د.ع</td></tr>
+            <tr><td>قهوة V60</td><td>كبير</td><td>5,500 د.ع</td></tr>
+            <tr><td>سبانيش لاتيه</td><td>كبير</td><td>5,000 د.ع</td></tr>
+        </table>
+    </section>
+
+    <section id="order" class="order-box">
+        <h2>اطلب قهوتك الآن</h2>
+        <button onclick="orderCoffee()">☕ اطلب كوبك الآن</button>
+        <p id="status-msg"></p>
+    </section>
+
+    <footer>جميع الحقوق محفوظة © 2026 - نادي الحلة للقهوة المختصة</footer>
+    <script src="script.js"></script>
+</body>
+</html>
