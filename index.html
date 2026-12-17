@@ -1,40 +1,64 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>من نحن - نادي الحلة للقهوة المختصة</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي الحلة للقهوة المختصة</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>نادي الحلة للقهوة المختصة</h1>
-    <nav>
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html">من نحن</a>
-      <a href="contact.html">تواصل معنا</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="about-section">
-      <h2>قصتنا وشغفنا بالقهوة المختصة</h2>
-      <p>تأسس نادي الحلة للقهوة المختصة ليكون الوجهة الأولى لعشاق القهوة المحمصة طازجاً في قلب بابل. نختار أجود محاصيل البن العالمية ونحمصها يومياً لنقدم لكم تجربة قهوة لا تُنسى.</p>
-      <p>نؤمن بأن كل كوب قهوة يحمل حكاية، من اختيار المزارع وحتى لحظة التحضير على أيدي أمهر الباريستا.</p>
-      <img src="coffee.jpg" alt="قهوة مختصة في نادي الحلة">
+    <header>
+        <h1>☕ نادي الحلة للقهوة المختصة</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="#menu">القائمة</a>
+            <a href="#order">اطلب الآن</a>
+            <a href="about.html">من نحن</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
 
-<h3>لماذا تختار نادي الحلة للقهوة المختصة؟</h3>
-<ul>
-  <li>تحميص طازج يومياً لأجود حبوب البن.</li>
-  <li>باريستا محترفون لتحضير المشروبات الباردة والساخنة.</li>
-  <li>أجواء هادئة ومناسبة للعمل والدراسة.</li>
-</ul>
+    <section id="home" class="hero">
+        <h2>نكهة القهوة الأصيلة في كل كوب</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>🔥 تحميص طازج</h3>
+                <img src="grinder.jpg" alt="مطحنة قهوة وحبوب بن محمصة طازجة" class="card-img">
+                <p>حبوب بن مختارة تُحمص يومياً.</p>
+            </div>
+            <div class="card">
+                <h3>🧊 مشروبات باردة</h3>
+                <img src="color-drinks.webp" alt="كوب آيس لاتيه بارد مع مكعبات الثلج" class="card-img">
+                <p>تشكيلة آيس لاتيه وكولد برو.</p>
+            </div>
+            <div class="card">
+                <h3>🍰 حلويات طازجة</h3>
+                <img src="sweets.jfif" alt="قطعة تشيز كيك طازجة مقدمة في طبق" class="card-img">
+                <p>كوكيز وتشيز كيك يومي.</p>
+            </div>
+        </div>
     </section>
-  </main>
 
-  <footer>
-    <p>جميع الحقوق محفوظة &copy; 2026 نادي الحلة للقهوة المختصة</p>
-  </footer>
-  <script src="js/script.js"></script>
+    <section id="menu" class="content">
+        <h2>قائمة المشروبات والأسعار</h2>
+        <img src="coffee.jpg" alt="فنجان قهوة مختصة برسمة قلب على حبوب البن" class="main-img">
+        <table>
+            <tr><th>المشروب</th><th>الحجم</th><th>السعر</th></tr>
+            <tr><td>إسبريسو دبل</td><td>صغير</td><td>3,000 د.ع</td></tr>
+            <tr><td>فلات وايت</td><td>وسط</td><td>4,500 د.ع</td></tr>
+            <tr><td>قهوة V60</td><td>كبير</td><td>5,500 د.ع</td></tr>
+            <tr><td>سبانيش لاتيه</td><td>كبير</td><td>5,000 د.ع</td></tr>
+        </table>
+    </section>
+
+    <section id="order" class="order-box">
+        <h2>اطلب قهوتك الآن</h2>
+        <button onclick="orderCoffee()">☕ اطلب كوبك الآن</button>
+        <p id="status-msg"></p>
+    </section>
+
+    <footer>جميع الحقوق محفوظة © 2026 - نادي الحلة للقهوة المختصة</footer>
+    <script src="js/script.js"></script>
 </body>
 </html>
